@@ -128,7 +128,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyMover
   speed: 2.5
-  lookAhead: 0.7
+  edgeMargin: 0.75
   groundLayer:
     serializedVersion: 2
     m_Bits: 64

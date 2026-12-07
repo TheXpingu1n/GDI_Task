@@ -1,5 +1,6 @@
 using UnityEngine;
-
+// This script manages audio playback for the game, including background music and sound effects.
+// It uses the Singleton pattern to ensure only one instance of the AudioManager exists in the scene.
 public class AudioManager : MonoBehaviour
 {
     public static AudioManager instance;
@@ -29,7 +30,9 @@ public class AudioManager : MonoBehaviour
             musicSource.Play();
         }
     }
-
+    // Public methods to play specific sound effects
+    // These methods can be called from other scripts to trigger sound effects 
+    // for jumping, collecting coins, killing enemies, and game over events.
     public void PlayJump() => PlaySFX(jumpClip);
     public void PlayCoin() => PlaySFX(coinClip);
     public void PlayEnemyKill() => PlaySFX(enemyKillClip);
